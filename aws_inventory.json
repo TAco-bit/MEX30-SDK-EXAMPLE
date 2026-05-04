@@ -1,0 +1,10 @@
+{
+    "fecha_reporte": "2026-04-09T22:44:13.693557",
+    "S3": [
+        "amzn-bucket-aco827"
+    ],
+    "EC2": [],
+    "Lambda": [
+        "MonitoringFunction"
+    ]
+}
